@@ -3,24 +3,24 @@
 class EndaraRelay < Formula
   desc "Local MCP tool aggregator — one endpoint for many MCP servers"
   homepage "https://github.com/endara-ai/endara-relay"
-  version "0.1.14"
+  version "0.1.15"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/endara-ai/endara-relay/releases/download/v#{version}/endara-relay-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "4a2ea92320e5326698e455c25429da4e326e8dbbd26507f522eb58781dfee3a3"
+      sha256 "8daf22c9f2f37d4e3ef5416da7c470f593e5aad9d6908110db949afa753de4a2"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/endara-ai/endara-relay/releases/download/v#{version}/endara-relay-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6e9187119eb37b2a638d8d758bb6000140ca3db9627eb576bc73936c8492a4bb"
+      sha256 "b3f743982367a071dd72ea8effa30ccd74d5d159e018faea614172a3b4ccfd16"
     end
     on_intel do
       url "https://github.com/endara-ai/endara-relay/releases/download/v#{version}/endara-relay-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e24127d92e3804471337f71a73d455ceed0655b0bb965255f462228a91e8d5ec"
+      sha256 "54513a2cbf5b5dc34089ba2c9a4b98717ed6a282e498fd032dd53d100e16d715"
     end
   end
 
